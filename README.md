@@ -20,7 +20,7 @@ in Electrical Engineering, Computer Science, and Robotics.
 
 [Academic Homepage](https://kyliansu.github.io/) ·
 [Google Scholar](https://scholar.google.com/citations?user=C5UsLmgAAAAJ) ·
-[LinkedIn](https://www.linkedin.com/in/%E5%9D%A6-%E8%8B%8F-5022b33aa/)
+[LinkedIn](https://www.linkedin.com/in/tan-su-5022b33aa/)
 
 ### 📚 Selected Publications
 
