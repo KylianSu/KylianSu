@@ -42,7 +42,5 @@ in Electrical Engineering, Computer Science, and Robotics.
 - ⚔️ Position: **Left winger (LW)**, attacking midfielder, and defensive midfielder
 - 💙 Supporter of **Manchester City** and the **France national football team**
 
-### 🤝 Let's Connect
-
 I welcome conversations about embodied AI, generative models, research
 opportunities, and potential collaborations.
