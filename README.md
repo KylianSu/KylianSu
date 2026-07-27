@@ -39,7 +39,7 @@ in Electrical Engineering, Computer Science, and Robotics.
 
 - 🏆 Captain of the **Zhicheng College Football Team**
 - 🏅 Member of the **SUSTech University Football Team**
-- 🛡️ Position: **Left winger (LW)**, attacking midfielder, and defensive midfielder
+- ⚔️ Position: **Left winger (LW)**, attacking midfielder, and defensive midfielder
 - 💙 Supporter of **Manchester City** and the **France national football team**
 
 ### 🤝 Let's Connect
