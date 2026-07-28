@@ -18,7 +18,7 @@ in Electrical Engineering, Computer Science, and Robotics.
 
 ### 🔗 Links
 
-[Academic Homepage](https://kyliansu.github.io/) ·
+[Academic Homepage](https://kyliansu.com/) ·
 [Google Scholar](https://scholar.google.com/citations?user=C5UsLmgAAAAJ) ·
 [LinkedIn](https://www.linkedin.com/in/tan-su-5022b33aa/)
 
