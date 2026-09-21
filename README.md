@@ -8,10 +8,10 @@ The Chinese University of Hong Kong**, supervised by
 Intern in the **Foundation Model Group at KNOWIN AI**, working closely with
 [Dr. Binghui Xie](https://scholar.google.com/citations?user=krUTLTkAAAAJ&hl=en).
 
-My research interests include **embodied AI**, **diffusion-based generative
-models**, and **world models**. My current work focuses on the generalization
-of generative robot policies and grounded spatial intelligence for embodied
-agents.
+My research interests include **embodied AI**, **vision-language models**,
+**diffusion-based generative policies**, and **continual learning**. My current
+work focuses on the generalization of generative robot policies, grounded
+spatial intelligence, and data-centric training for embodied agents.
 
 I am actively looking for **PhD or MPhil opportunities for Fall 2027 entry**
 in Electrical Engineering, Computer Science, and Robotics.
@@ -24,16 +24,18 @@ in Electrical Engineering, Computer Science, and Robotics.
 
 ### 📚 Selected Publications
 
-- **A General Bézier Tree Encoding Counterfactual Framework for
-  Retinal-Vessel-Mediated Disease Analysis**  
-  **Tan Su**, Ethan Elio Meidinger, Lin Gu, Ruogu Fang  
-  *Preprint, 2026* · [arXiv](https://arxiv.org/abs/2605.13015)
+- **MemCorr-DP: Counterfactual Correspondence Conditioning for a Diffusion
+  Policy Guided by a Reference**<br>
+  **Tan Su**\*, HaoXiang Yang\*, Ruxin Wang\*, Binghui Xie<br>
+  *arXiv preprint, 2026 · preparing for CVPR 2027* ·
+  [arXiv:2609.06615](https://arxiv.org/abs/2609.06615)
 
-- **An Off-Line Self-Calibration Method for Resistive Insole Pressure
-  Sensors**  
-  H. Wang, **T. Su**, S. Sun, H. Xian, Y. Zhang, C. Fu, Y. Leng  
-  *IEEE RCAR, 2025 (Oral)* ·
-  [IEEE Xplore](https://ieeexplore.ieee.org/document/11139699/)
+- **Multiple-Choice Supervision for Embodied Vision-Language Models: A
+  Data-Centric Fine-Tuning Framework**<br>
+  **Tan Su**\* (co-first author, listed first), Binghui Xie, HaoXiang Yang,
+  Yangkai Wei, Ruxin Wang, and collaborators<br>
+  *ICLR 2027 submission* · A 10,000-example capability-indexed dataset and
+  controlled study of option-aware supervision for embodied VLMs.
 
 ### ⚽ Beyond Research
 
