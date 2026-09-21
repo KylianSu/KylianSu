@@ -24,18 +24,16 @@ in Electrical Engineering, Computer Science, and Robotics.
 
 ### 📚 Selected Publications
 
-- **MemCorr-DP: Counterfactual Correspondence Conditioning for a Diffusion
-  Policy Guided by a Reference**<br>
-  **Tan Su**\*, HaoXiang Yang\*, Ruxin Wang\*, Binghui Xie<br>
-  *arXiv preprint, 2026 · preparing for CVPR 2027* ·
-  [arXiv:2609.06615](https://arxiv.org/abs/2609.06615)
+- **A General Bézier Tree Encoding Counterfactual Framework for
+  Retinal-Vessel-Mediated Disease Analysis**<br>
+  **Tan Su**, Ethan Elio Meidinger, Lin Gu, Ruogu Fang<br>
+  *Preprint, 2026* · [arXiv](https://arxiv.org/abs/2605.13015)
 
-- **Multiple-Choice Supervision for Embodied Vision-Language Models: A
-  Data-Centric Fine-Tuning Framework**<br>
-  **Tan Su**\* (co-first author, listed first), Binghui Xie, HaoXiang Yang,
-  Yangkai Wei, Ruxin Wang, and collaborators<br>
-  *ICLR 2027 submission* · A 10,000-example capability-indexed dataset and
-  controlled study of option-aware supervision for embodied VLMs.
+- **An Off-Line Self-Calibration Method for Resistive Insole Pressure
+  Sensors**<br>
+  H. Wang, **T. Su**, S. Sun, H. Xian, Y. Zhang, C. Fu, Y. Leng<br>
+  *IEEE RCAR, 2025 (Oral)* ·
+  [IEEE Xplore](https://ieeexplore.ieee.org/document/11139699/)
 
 ### ⚽ Beyond Research
 
