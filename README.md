@@ -11,6 +11,9 @@ vision-language models**, **multimodal learning**, and **continual learning**.
 I study how post-training can improve spatial reasoning while preserving
 the capabilities a model already has.
 
+> **Dec. 2026** · I’m a co-first author on two papers accepted at **ICLR 2027**.
+> I’ll share the links once we release the code.
+
 - **Research Assistant · The Chinese University of Hong Kong**<br>
   I study embodied reasoning and robot policy generalization with
   [Prof. James Cheng](https://www.cse.cuhk.edu.hk/~jcheng/) in the
